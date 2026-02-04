@@ -1,0 +1,164 @@
+# Category definitions for blockchain technology classification
+
+categories:
+  consensus:
+    name: Consensus
+    description: 합의 알고리즘 및 블록 생성 메커니즘
+    keywords:
+      - consensus
+      - proof of stake
+      - proof of work
+      - BFT
+      - byzantine
+      - tendermint
+      - finality
+      - validator
+      - block production
+      - leader election
+
+  zk:
+    name: Zero Knowledge
+    description: 영지식 증명 기술
+    keywords:
+      - zero knowledge
+      - zkSNARK
+      - zkSTARK
+      - PLONK
+      - zkVM
+      - recursive proof
+      - zkEVM
+      - validity proof
+      - zkRollup
+      - circuit
+
+  security:
+    name: Security
+    description: 보안 취약점 및 감사
+    keywords:
+      - vulnerability
+      - exploit
+      - reentrancy
+      - MEV
+      - front-running
+      - sandwich attack
+      - flash loan attack
+      - audit
+      - security
+      - bug bounty
+
+  scaling:
+    name: Scaling
+    description: 확장성 솔루션
+    keywords:
+      - layer 2
+      - L2
+      - rollup
+      - optimistic rollup
+      - sharding
+      - data availability
+      - blob
+      - EIP-4844
+      - throughput
+      - TPS
+
+  defi:
+    name: DeFi
+    description: DeFi 프로토콜 기술
+    keywords:
+      - AMM
+      - liquidity
+      - lending
+      - borrowing
+      - yield
+      - staking
+      - derivatives
+      - oracle
+      - price feed
+      - liquidation
+
+  infrastructure:
+    name: Infrastructure
+    description: 노드 및 네트워크 인프라
+    keywords:
+      - node
+      - client
+      - RPC
+      - P2P
+      - networking
+      - sync
+      - archive
+      - pruning
+      - mempool
+      - transaction pool
+
+  cryptography:
+    name: Cryptography
+    description: 일반 암호학 연구
+    keywords:
+      - signature
+      - BLS
+      - ECDSA
+      - MPC
+      - threshold
+      - encryption
+      - hash
+      - commitment
+      - VRF
+      - VDF
+
+  interop:
+    name: Interoperability
+    description: 크로스체인 및 브릿지
+    keywords:
+      - bridge
+      - cross-chain
+      - IBC
+      - relay
+      - atomic swap
+      - interoperability
+      - message passing
+      - light client
+      - state proof
+
+  privacy:
+    name: Privacy
+    description: 프라이버시 기술
+    keywords:
+      - privacy
+      - mixer
+      - stealth address
+      - confidential
+      - ring signature
+      - bulletproof
+      - tornado
+      - anonymous
+
+  tooling:
+    name: Tooling
+    description: 개발 도구 및 프레임워크
+    keywords:
+      - compiler
+      - debugger
+      - SDK
+      - framework
+      - testing
+      - fuzzing
+      - formal verification
+      - IDE
+      - developer tools
+
+# Importance score modifiers
+importance_modifiers:
+  high_priority_keywords:
+    - vulnerability
+    - exploit
+    - critical
+    - breaking change
+    - security advisory
+    - CVE
+
+  low_priority_keywords:
+    - tutorial
+    - beginner
+    - introduction
+    - overview

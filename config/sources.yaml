@@ -1,0 +1,31 @@
+# RSS and data source configuration
+sources:
+  arxiv:
+    enabled: true
+    feeds:
+      - url: http://arxiv.org/rss/cs.CR
+        name: Cryptography
+      - url: http://arxiv.org/rss/cs.DC
+        name: Distributed Computing
+    keywords:
+      - blockchain
+      - smart contract
+      - cryptocurrency
+      - distributed ledger
+      - consensus
+
+  github:
+    enabled: true
+    repos:
+      - owner: ethereum
+        repo: go-ethereum
+      - owner: bitcoin
+        repo: bitcoin
+
+  blogs:
+    enabled: true
+    feeds:
+      - url: https://blog.ethereum.org/feed.xml
+        name: Ethereum Foundation
+      - url: https://blog.chain.link/rss/
+        name: Chainlink Blog
